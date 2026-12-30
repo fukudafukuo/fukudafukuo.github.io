@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fukudafukuo.github.io/totonoe/sitemap.xml
+Sitemap: https://fukudafukuo.github.io/totonoe/sitemap-portrait.xml
